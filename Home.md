@@ -1,8 +1,8 @@
-Welcome to the tether wiki! \n \n 
+#Welcome to the tether wiki!
 
-How to install \n
-#In tether directory \n
-chmod +x tether \n
-mkdir /opt/tether \n
-mv tether /opt/tether/tether \n
-ln -s /opt/tether/tether /usr/bin/tether \n
+##How to install 
+###In tether directory 
+###chmod +x tether 
+###mkdir /opt/tether
+###mv tether /opt/tether/tether 
+###ln -s /opt/tether/tether /usr/bin/tether 
